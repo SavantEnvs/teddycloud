@@ -1,0 +1,3 @@
+GET /api/settings/get/no.such.option HTTP/1.1
+Host: teddycloud
+

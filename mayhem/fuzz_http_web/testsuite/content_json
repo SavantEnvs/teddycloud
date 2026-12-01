@@ -1,0 +1,3 @@
+GET /content/json/get/0011223344556677 HTTP/1.1
+Host: teddycloud
+

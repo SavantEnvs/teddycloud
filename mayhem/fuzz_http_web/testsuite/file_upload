@@ -1,0 +1,11 @@
+POST /api/fileUpload?path=/&special=library HTTP/1.1
+Host: teddycloud
+Content-Type: multipart/form-data; boundary=XyZ
+Content-Length: 197
+
+--XyZ
+Content-Disposition: form-data; name="file"; filename="a.tap"
+Content-Type: application/octet-stream
+
+{"type":"tap","audio_id":1,"filepath":"lib://a.taf","name":"x","files":[]}
+--XyZ--

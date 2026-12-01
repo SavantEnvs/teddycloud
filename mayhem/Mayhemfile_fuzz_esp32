@@ -1,0 +1,9 @@
+project: savantenvs/teddycloud
+target: fuzz_esp32
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_esp32/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_esp32
+    libfuzzer: true
+    timeout: 10

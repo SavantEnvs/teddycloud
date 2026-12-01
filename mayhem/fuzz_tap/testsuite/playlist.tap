@@ -1,0 +1,1 @@
+{"type": "tap", "audio_id": 1700000000, "filepath": "lib://out/x.taf", "name": "Mix", "files": [{"filepath": "lib://a.mp3", "name": "A"}, {"filepath": "lib://b.mp3", "name": "B"}]}

@@ -1,0 +1,5 @@
+POST /api/settings/set/no.such.option HTTP/1.1
+Host: teddycloud
+Content-Length: 4
+
+true

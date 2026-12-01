@@ -1,0 +1,4 @@
+GET /v1/time HTTP/1.1
+Host: prod.de.tbs.toys
+User-Agent: TB/0.0.0 r 1.0
+

@@ -1,0 +1,4 @@
+GET /v2/content/0011223344556677 HTTP/1.1
+Host: prod.de.tbs.toys
+Range: bytes=0-100
+

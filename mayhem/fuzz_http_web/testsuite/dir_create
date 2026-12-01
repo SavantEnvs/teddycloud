@@ -1,0 +1,5 @@
+POST /api/dirCreate?special=library HTTP/1.1
+Host: teddycloud
+Content-Length: 5
+
+foo%2
